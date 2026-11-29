@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#05060c"/>
+      <stop offset="1" stop-color="#0c2a1d"/>
+    </linearGradient>
+    <linearGradient id="soil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4a3322"/>
+      <stop offset="1" stop-color="#1a110b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#13ec7a" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#13ec7a" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="carrot" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff9d3c"/>
+      <stop offset="1" stop-color="#e06d12"/>
+    </linearGradient>
+    <radialGradient id="tomato" cx="0.35" cy="0.35" r="0.7">
+      <stop offset="0" stop-color="#ff6b5a"/>
+      <stop offset="1" stop-color="#c62020"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Hintergrund -->
+  <rect width="1200" height="500" fill="url(#sky)"/>
+  <circle cx="975" cy="300" r="260" fill="url(#glow)"/>
+
+  <!-- Erde -->
+  <path d="M0 365 Q150 352 300 362 T600 360 T900 358 T1200 362 V500 H0 Z" fill="url(#soil)"/>
+  <path d="M0 365 Q150 352 300 362 T600 360 T900 358 T1200 362" fill="none" stroke="#6b4a30" stroke-width="3"/>
+  <!-- Feuchtepunkte im Boden -->
+  <g fill="#4fc3f7" opacity="0.35">
+    <circle cx="890" cy="420" r="4"/><circle cx="930" cy="455" r="3"/><circle cx="975" cy="430" r="5"/>
+    <circle cx="1040" cy="470" r="3"/><circle cx="1060" cy="415" r="4"/><circle cx="1130" cy="445" r="5"/>
+    <circle cx="860" cy="475" r="3"/><circle cx="1000" cy="485" r="4"/>
+  </g>
+
+  <!-- Wassertropfen -->
+  <g fill="#4fc3f7">
+    <path d="M900 112 C912 128 912 142 900 142 C888 142 888 128 900 112 Z"/>
+    <path d="M965 72 C977 88 977 102 965 102 C953 102 953 88 965 72 Z" opacity="0.8"/>
+    <path d="M1035 128 C1047 144 1047 158 1035 158 C1023 158 1023 144 1035 128 Z" opacity="0.9"/>
+    <path d="M1110 90 C1120 103 1120 114 1110 114 C1100 114 1100 103 1110 90 Z" opacity="0.7"/>
+  </g>
+
+  <!-- Karotte -->
+  <g>
+    <path d="M806 364 L846 364 L828 478 Z" fill="url(#carrot)"/>
+    <g stroke="#b85a10" stroke-width="2.5" stroke-linecap="round">
+      <line x1="814" y1="390" x2="826" y2="390"/><line x1="830" y1="412" x2="838" y2="412"/>
+      <line x1="818" y1="432" x2="828" y2="432"/>
+    </g>
+    <g fill="none" stroke="#3ccf6e" stroke-width="7" stroke-linecap="round">
+      <path d="M826 364 Q806 330 792 300"/><path d="M826 364 Q826 320 830 284"/><path d="M826 364 Q850 330 866 302"/>
+    </g>
+  </g>
+
+  <!-- Salat -->
+  <g>
+    <g fill="none" stroke="#c9a27a" stroke-width="2.5" stroke-linecap="round" opacity="0.8">
+      <path d="M940 366 Q930 400 912 430"/><path d="M945 366 Q948 410 940 450"/><path d="M950 366 Q966 400 978 428"/>
+    </g>
+    <ellipse cx="918" cy="335" rx="30" ry="20" fill="#2fae5a" transform="rotate(-25 918 335)"/>
+    <ellipse cx="972" cy="335" rx="30" ry="20" fill="#2fae5a" transform="rotate(25 972 335)"/>
+    <ellipse cx="945" cy="322" rx="28" ry="32" fill="#45d277"/>
+    <ellipse cx="930" cy="345" rx="26" ry="18" fill="#7ee89f"/>
+    <ellipse cx="962" cy="347" rx="26" ry="18" fill="#6ddf90"/>
+    <path d="M945 300 L945 360" stroke="#c8f5d6" stroke-width="3" opacity="0.6"/>
+  </g>
+
+  <!-- Bodenfeuchtesensor -->
+  <g>
+    <path d="M1018 258 a22 22 0 0 1 32 0" fill="none" stroke="#13ec7a" stroke-width="4" stroke-linecap="round"/>
+    <path d="M1008 246 a36 36 0 0 1 52 0" fill="none" stroke="#13ec7a" stroke-width="4" stroke-linecap="round" opacity="0.6"/>
+    <path d="M998 234 a50 50 0 0 1 72 0" fill="none" stroke="#13ec7a" stroke-width="4" stroke-linecap="round" opacity="0.3"/>
+    <rect x="1018" y="282" width="32" height="40" rx="5" fill="#111816" stroke="#13ec7a" stroke-width="3"/>
+    <rect x="1026" y="292" width="16" height="12" rx="2" fill="#13ec7a" opacity="0.8"/>
+    <path d="M1022 322 H1046 V430 L1034 450 L1022 430 Z" fill="#111816" stroke="#13ec7a" stroke-width="3"/>
+    <line x1="1034" y1="335" x2="1034" y2="428" stroke="#13ec7a" stroke-width="2" opacity="0.5"/>
+  </g>
+
+  <!-- Tomatenpflanze -->
+  <g>
+    <g fill="none" stroke="#c9a27a" stroke-width="2.5" stroke-linecap="round" opacity="0.8">
+      <path d="M1110 366 Q1100 400 1088 440"/><path d="M1112 366 Q1125 405 1140 432"/>
+    </g>
+    <path d="M1110 366 Q1106 300 1112 220" fill="none" stroke="#2fae5a" stroke-width="7" stroke-linecap="round"/>
+    <path d="M1109 300 Q1080 285 1070 262" fill="none" stroke="#2fae5a" stroke-width="5" stroke-linecap="round"/>
+    <path d="M1110 270 Q1140 255 1150 232" fill="none" stroke="#2fae5a" stroke-width="5" stroke-linecap="round"/>
+    <ellipse cx="1068" cy="258" rx="18" ry="10" fill="#45d277" transform="rotate(-30 1068 258)"/>
+    <ellipse cx="1152" cy="228" rx="18" ry="10" fill="#45d277" transform="rotate(30 1152 228)"/>
+    <ellipse cx="1112" cy="214" rx="12" ry="20" fill="#45d277"/>
+    <ellipse cx="1132" cy="320" rx="18" ry="10" fill="#45d277" transform="rotate(20 1132 320)"/>
+    <circle cx="1082" cy="300" r="17" fill="url(#tomato)"/>
+    <circle cx="1140" cy="275" r="15" fill="url(#tomato)"/>
+    <circle cx="1095" cy="333" r="14" fill="url(#tomato)"/>
+    <g fill="#2fae5a"><circle cx="1082" cy="284" r="4"/><circle cx="1140" cy="261" r="4"/><circle cx="1095" cy="320" r="3.5"/></g>
+  </g>
+
+  <!-- Schriftzug -->
+  <text x="70" y="215" font-family="DejaVu Sans, Arial, sans-serif" font-weight="bold" font-size="104" letter-spacing="-2">
+    <tspan fill="#ffffff">ROOT</tspan><tspan fill="#13ec7a">Sense</tspan>
+  </text>
+  <rect x="74" y="240" width="90" height="5" rx="2.5" fill="#13ec7a"/>
+  <text x="72" y="290" font-family="DejaVu Sans, Arial, sans-serif" font-size="30" fill="#a9c4b5">Smarte Bewässerung für Beet &amp; Topf</text>
+</svg>
